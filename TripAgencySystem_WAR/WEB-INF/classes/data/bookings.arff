@@ -1,0 +1,13 @@
+@relation bookings
+
+@attribute destination string
+@attribute price numeric
+@attribute duration numeric
+@attribute activity_type {Adventure,Culture,Relaxation}
+@attribute booked {yes,no}
+
+@data
+'Paris',499.99,5,Culture,yes
+'London',599.99,7,Adventure,yes
+'Rome',399.99,4,Relaxation,no
+'Berlin',549.99,6,Culture,yes
